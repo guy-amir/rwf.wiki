@@ -9,3 +9,4 @@ Approximation of some (bessel funciton)*x^2:<br>0
 Top 5 wavelets distribution:<br>
 ![](https://user-images.githubusercontent.com/53465670/78512401-e0ee1100-77ac-11ea-9665-35c9cca22702.png)<br>
 Histogram of the most popular wavelets for each y, arranged by color. Notice how the the less popular wavelets are deeper nodes in the tree.
+![](https://user-images.githubusercontent.com/53465670/78512593-a71e0a00-77ae-11ea-8626-250057239243.png)
